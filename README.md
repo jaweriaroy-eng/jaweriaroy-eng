@@ -1,6 +1,6 @@
 # Hi, I'm Hafiza Jaweria 👋
 
-### Aspiring DevOps Engineer
+### DevOps Engineer | AWS | Docker | Jenkins | Kubernetes | Terraform | Linux
 
 I have been actively learning and building DevOps projects for over 1 year, with hands-on experience in AWS, Docker, Jenkins, Kubernetes, Terraform, Linux, and CI/CD pipelines.
 
