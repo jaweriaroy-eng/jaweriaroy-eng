@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Hafiza Jaweria 👋
 
-<!--
-**jaweriaroy-eng/jaweriaroy-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring DevOps Engineer
 
-Here are some ideas to get you started:
+I am a DevOps enthusiast with hands-on experience in AWS, Docker, Jenkins, Kubernetes, Terraform, Linux, and GitHub. I enjoy building cloud-based projects and learning modern DevOps practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- AWS EC2
+- Docker
+- Jenkins
+- Kubernetes
+- Terraform
+- Linux
+- Git & GitHub
+- CI/CD Pipelines
+
+## Projects
+
+### GreenX DCS Assessment Tool
+- Dockerized FastAPI application
+- AWS EC2 deployment
+- MySQL database integration
+
+### Jenkins Pipeline Demo
+- Automated CI/CD Pipeline
+- GitHub Integration
+
+### Linux Fundamentals
+- Linux Administration
+- Bash Scripting
+
+## Currently Learning
+
+- Kubernetes Administration
+- Monitoring & Observability
+- Advanced AWS Services
+
+## Connect With Me
+
+🔗 LinkedIn:
+https://www.linkedin.com/in/hafiza-jaweria-545a7a23a/
+
+🔗 GitHub:
+https://github.com/jaweriaroy-eng
